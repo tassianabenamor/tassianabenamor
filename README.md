@@ -24,6 +24,9 @@
   </a>
 </p>
 
+Product Owner com trajetória em design, UX/UI e desenvolvimento de software, e entusiasta de IA aplicada a produto.
+Acredito que transformar uma solução tecnicamente robusta em impacto também exige olhar para mercado, usuários e ecossistema.
+
 <!-- Experiencia de trabalho -->
 ## Experiência de trabalho
 
@@ -50,8 +53,13 @@ Dez/2022 - atual
 - A-CSPO®, Advanced Certified Scrum Product Owner (Scrum Alliance, 2026)
 - CSPO®, Certified Scrum Product Owner
 
+## Explorando IA
+
+- **AI Product Builder** ([PM3](https://pm3.com.br/)) • Em andamento
+- **AI Product Specialist** (PM3) • Em andamento
+
 ---
 
 *Sinta-se à vontade para me visitar no [LinkedIn](https://www.linkedin.com/in/tassiana-benamor/) e conhecer mais sobre minha trajetória.*
 
-<p align="center">Portfólio de projetos abaixo. ⬇️</p>
+<!-- <p align="center">Portfólio de projetos abaixo. ⬇️</p> -->
