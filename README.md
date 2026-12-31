@@ -8,7 +8,7 @@
 <p align="left">
   
   <a href="[https://www.linkedin.com/in/tassiana-benamor/](https://komarev.com/ghpvc/?username=tassianabenamor&color=blueviolet)" target="_blank">
-    <img align="center" src="https://komarev.com/ghpvc/?username=tassianabenamor&color=blueviolet" alt="Profile views"/>
+    <img align="center" src="https://komarev.com/ghpvc/?username=tassianabenamor&color=0D9488" alt="Profile views"/>
   </a>
   <a href="https://www.linkedin.com/in/tassiana-benamor/" target="_blank">
     <img align="center" src="https://img.shields.io/badge/-LinkedIn-05122A?style=flat&logo=linkedin&color=5e5e5e" alt="linkedin"/>
