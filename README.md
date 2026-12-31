@@ -1,5 +1,5 @@
 <!-- Github card -->
-<img align="right" height="590em" src="https://raw.githubusercontent.com/gist/tassianabenamor/36fc222e47cab186d27ef0454ec810ee/raw/443ce5a52ea14a19c32a728acdf8915b691f6885/githubcardtassi.svg"/>
+<!-- <img align="right" height="590em" src="https://raw.githubusercontent.com/gist/tassianabenamor/36fc222e47cab186d27ef0454ec810ee/raw/443ce5a52ea14a19c32a728acdf8915b691f6885/githubcardtassi.svg"/> -->
 
 <!-- Mensagem de boas vindas -->
 <h1 align="left">Olá 👋 eu sou a Tassi!</h1>
@@ -25,26 +25,33 @@
 </p>
 
 <!-- Experiencia de trabalho -->
-<h2>Experiência de trabalho</h2>
+## Experiência de trabalho
 
-**Desenvolvedora de Software** \
-[**Radix**](https://www.linkedin.com/company/radix-brasil/mycompany/verification/) • Estágio \
-Linguagens & Tecnologias: `C#`, `React`, `Typescript`. \
-2022 - atual
-<br/>
-<br/>
+### [Radix](https://radixeng.com.br/)
+Dez/2022 - atual
 
-<!-- Outras experiências -->
-<h2>Formação acadêmica</h2>
+- **Product Owner II** • Mar/2026 - atual
+  Projetos de Pesquisa, Desenvolvimento e Inovação (PD&I)
+- **Product Owner I** • Dez/2024 - Mar/2026
+- **Product Owner (estágio)** • Fev/2024 - Dez/2024
+- **Desenvolvedora de Software (estágio)** • Dez/2022 - Jan/2024
+  Linguagens & Tecnologias: `C#`, `React`, `TypeScript`
 
-**Análise e Desenvolvimento de Sistemas** \
-[**Infnet**](https://www.linkedin.com/school/instituto-infnet/) • Cursando \
-Grade curricular: `Android`, `Front-end`, `Back-end` e `Dados`. \
-2021 - 2024
-<br/>
-<br/>
+## Formação acadêmica
 
-<!-- Convite a continuar a conversa -->
-<hr>
+**Digital Product Management**, MBA - [FIAP](https://www.fiap.com.br/) • 2024 - 2025
 
-*Sinta-se a vontade para me visitar no [LinkedIn](https://www.linkedin.com/in/tassiana-benamor/) e conhecer mais sobre minha trajetória.*
+**Análise e Desenvolvimento de Sistemas**, Graduação - [Infnet](https://www.infnet.edu.br/) • 2021 - 2024
+
+**Estudos de Mídia**, Graduação - UFF • 2014 - 2019
+
+## Certificações
+
+- A-CSPO®, Advanced Certified Scrum Product Owner (Scrum Alliance, 2026)
+- CSPO®, Certified Scrum Product Owner
+
+---
+
+*Sinta-se à vontade para me visitar no [LinkedIn](https://www.linkedin.com/in/tassiana-benamor/) e conhecer mais sobre minha trajetória.*
+
+<p align="center">Portfólio de projetos abaixo. ⬇️</p>
