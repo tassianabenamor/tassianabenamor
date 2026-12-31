@@ -38,7 +38,6 @@ Dez/2022 - atual
 - **Product Owner I** • Dez/2024 - Mar/2026
 - **Product Owner (estágio)** • Fev/2024 - Dez/2024
 - **Desenvolvedora de Software (estágio)** • Dez/2022 - Jan/2024
-  Linguagens & Tecnologias: `C#`, `React`, `TypeScript`
 
 ## Formação acadêmica
 
